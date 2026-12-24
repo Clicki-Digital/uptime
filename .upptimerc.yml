@@ -252,6 +252,17 @@ sites:
       - 308
       - 403
       - 415
+  - name: God Divine
+    url: https://goddivine.com/
+    expectedStatusCodes:
+      - 0
+      - 200
+      - 301
+      - 302
+      - 307
+      - 308
+      - 403
+      - 415
   - name: Gold Coast Edge Protection
     url: https://gcep.net.au
     expectedStatusCodes:
