@@ -1466,18 +1466,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/arc.lbholden.com.au.ico",
     "slug": "lb-holden-arc",
     "status": "down",
-    "uptime": "3.33%",
-    "uptimeDay": "3.33%",
-    "uptimeWeek": "3.33%",
-    "uptimeMonth": "3.33%",
-    "uptimeYear": "3.33%",
+    "uptime": "2.02%",
+    "uptimeDay": "2.02%",
+    "uptimeWeek": "2.02%",
+    "uptimeMonth": "2.02%",
+    "uptimeYear": "2.02%",
     "time": 634,
     "timeDay": 634,
     "timeWeek": 634,
     "timeMonth": 634,
     "timeYear": 634,
     "dailyMinutesDown": {
-      "2027-01-01": 6
+      "2027-01-01": 11
     }
   },
   {
