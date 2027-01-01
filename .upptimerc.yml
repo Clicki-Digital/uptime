@@ -340,6 +340,18 @@ sites:
       - 308
       - 403
       - 415
+  - name: "LB Holden"
+    url: "https://arc.lbholden.com.au"
+    maxResponseTime: 20000
+    expectedStatusCodes:
+      - 0
+      - 200
+      - 301
+      - 302
+      - 307
+      - 308
+      - 403
+      - 415
   - name: Portal - Jerry Savelle Ministries International Australia
     url: https://portal.jsmiaustralia.org
     expectedStatusCodes:
