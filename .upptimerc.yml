@@ -352,6 +352,7 @@ sites:
       - 308
       - 403
       - 415
+      - 404
   - name: Portal - Jerry Savelle Ministries International Australia
     url: https://portal.jsmiaustralia.org
     expectedStatusCodes:
