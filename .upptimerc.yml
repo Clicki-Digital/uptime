@@ -340,7 +340,7 @@ sites:
       - 308
       - 403
       - 415
-  - name: "LB Holden"
+  - name: "LB Holden - ARC"
     url: "https://arc.lbholden.com.au"
     maxResponseTime: 20000
     expectedStatusCodes:
